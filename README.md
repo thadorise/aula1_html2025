@@ -1,2 +1,2 @@
 # aula1_html2025
-Conjunto de codigos HTML feitos em sala de aula no cruso Técnico da escola Mesquita, Porto Alegre
+Conjunto de códigos HTML feitos em sala de aula no curso Técnico da escola Mesquita, Porto Alegre
